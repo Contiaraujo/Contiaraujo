@@ -176,12 +176,39 @@
 <h2 align="center">🚀 Projetos em Destaque</h2>
 
 <p align="center">
-  <i>Espaço reservado para os meus principais projetos.</i>
+  Aplicações e estudos que conectam desenvolvimento, conteúdo e experiência de uso.
 </p>
+
+### ✒️ Notarial — experiência digital
+
+Estudo autoral de **Gabriel Conti** para um cenário notarial fictício. Reúne diretório com busca e filtros, oito temas de exemplo e cinco percursos interativos com dados fictícios, sem realizar atendimento real.
+
+**Tecnologias:** Astro • TypeScript • CSS • Vitest • Playwright  
+**Foco:** UX, conteúdo, acessibilidade, responsividade e simulações locais.  
+**Desenvolvimento com IA:** OpenAI Codex
+
+[Repositório](https://github.com/Contiaraujo/notarial) · [Demonstração](https://contiaraujo.github.io/notarial/)
+
+<details>
+<summary>Ver uma prévia da interface</summary>
+
+![Interface do Notarial](https://raw.githubusercontent.com/Contiaraujo/notarial/main/docs/portfolio/screenshots/notarial-desktop.jpg)
+
+</details>
 
 <br>
 
-<h3 align="center">📸 Portfólio Jannike</h3> <p align="center"> <a href="https://portfolio-jannike.vercel.app"> </a> </p> <p> Portfólio fotográfico desenvolvido para apresentação profissional de trabalhos, projetos e galerias. </p> <p> O projeto utiliza <strong>Sanity CMS</strong>, permitindo que projetos, fotografias, perfil e informações de contato sejam administrados através de um painel de conteúdo sem necessidade de alterar o código da aplicação. </p> <p> <strong>Tecnologias:</strong><br> React • TypeScript • Vite • React Router • Sanity CMS • Vitest • Testing Library </p> <p> <strong>Desenvolvimento com IA:</strong><br> GitHub Copilot • OpenAI Codex </p> <p align="center"> <a href="https://github.com/Contiaraujo/Projeto-Portfolio-Fotografia"> 🔗 Repositório </a> &nbsp;•&nbsp; <a href="https://portfolio-jannike.vercel.app"> 🌐 Projeto Online </a> </p> </td> <td width="50%" valign="top">
+### 📸 Portfólio Jannike
+
+Portfólio fotográfico para apresentação profissional de trabalhos, projetos e galerias. Projetos, fotografias, perfil e informações de contato podem ser administrados pelo **Sanity CMS**, sem alterar o código da aplicação.
+
+**Tecnologias:** React • TypeScript • Vite • React Router • Sanity CMS • Vitest • Testing Library  
+**Foco:** apresentação visual, conteúdo gerenciável e experiência de navegação.  
+**Desenvolvimento com IA:** GitHub Copilot • OpenAI Codex
+
+[Repositório](https://github.com/Contiaraujo/Projeto-Portfolio-Fotografia) · [Projeto online](https://portfolio-jannike.vercel.app)
+
+<br>
 
 ---
 
