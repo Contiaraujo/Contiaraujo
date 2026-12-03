@@ -45,7 +45,7 @@
 </p>
 
 <p align="left">
-  Atualmente, meu principal foco de estudo é <strong>Python</strong>,
+  Atualmente, meu principal foco de estudo é <strong>Node.JS e Gerenciamento de infraestrutura em Nuvem</strong>,
   acompanhado por conhecimentos em <strong>HTML5</strong>,
   <strong>CSS3</strong> e <strong>JavaScript</strong>.
 </p>
