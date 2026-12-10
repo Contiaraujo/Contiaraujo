@@ -1,4 +1,8 @@
-<h1 align="center">Gabriel Conti Araújo</h1><p align="center">Desenvolvimento de software | Cloud | Inteligência artificial</p><table>
+<h1 align="center">Gabriel Conti Araújo</h1>
+
+<p align="center">Desenvolvimento de software | Cloud | Inteligência artificial</p>
+
+<table>
   <tr>
     <td width="62%" valign="top">
       <h3>Sobre mim</h3>
@@ -35,9 +39,13 @@
       </a>
     </td>
   </tr>
-</table><p align="center">
+</table>
+
+<p align="center">
   <strong>IA no meu fluxo de trabalho</strong>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://ai.azure.com/favicon.ico" width="40" height="40" alt="Microsoft Foundry" title="Microsoft Foundry" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/microsoft/AgentPlatformAdvisor/main/images/copilot-studio.png" width="40" height="40" alt="Microsoft Copilot Studio" title="Microsoft Copilot Studio" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chatgpt.png" width="40" height="40" alt="ChatGPT" title="ChatGPT" />&nbsp;&nbsp;
@@ -45,11 +53,18 @@
   <img src="https://cdn.simpleicons.org/claudecode/D97757" width="40" height="40" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/github-copilot-dark.png" width="40" height="40" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;&nbsp;
   <img src="https://lovable.dev/favicon.ico" width="40" height="40" alt="Lovable" title="Lovable" />
-</p><p align="center">
+</p>
+
+<p align="center">
   <sub>Microsoft Foundry · Microsoft Copilot Studio · ChatGPT · OpenAI Codex · Claude Code · GitHub Copilot · Lovable</sub>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Contiaraujo/Contiaraujo/main/acrade-contributions.svg" width="100%" alt="Pac-Man percorrendo meu gráfico de contribuições no GitHub" />
-</p>Projetos em destaque
+</p>
+
+## Projetos em destaque
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -65,28 +80,50 @@
       <p><a href="https://github.com/Contiaraujo/Projeto-Portfolio-Fotografia">Repositório</a> · <a href="https://portfolio-jannike.vercel.app">Projeto online</a></p>
     </td>
   </tr>
-</table><details>
-<summary>Notarial — ver prévia e detalhes</summary><p align="center">
+</table>
+
+<details>
+<summary>Notarial — ver prévia e detalhes</summary>
+
+<p align="center">
   <a href="https://contiaraujo.github.io/notarial/">
     <img src="https://raw.githubusercontent.com/Contiaraujo/notarial/main/docs/portfolio/screenshots/notarial-desktop.jpg" width="100%" alt="Prévia da interface do projeto Notarial" />
   </a>
-</p>Estudo autoral de Gabriel Conti para um cenário notarial fictício. Reúne diretório com busca e filtros, oito temas de exemplo e cinco percursos interativos com dados fictícios, sem realizar atendimento real.
+</p>
 
-Tecnologias: Astro · TypeScript · CSS · Vitest · Playwright
-Foco: UX, conteúdo, acessibilidade, responsividade e simulações locais.
-Desenvolvimento com IA: OpenAI Codex
-</details><details>
-<summary>Portfólio Jannike — ver prévia e detalhes</summary><p align="center">
+Estudo autoral de **Gabriel Conti** para um cenário notarial fictício. Reúne diretório com busca e filtros, oito temas de exemplo e cinco percursos interativos com dados fictícios, sem realizar atendimento real.
+
+**Tecnologias:** Astro · TypeScript · CSS · Vitest · Playwright<br>
+**Foco:** UX, conteúdo, acessibilidade, responsividade e simulações locais.<br>
+**Desenvolvimento com IA:** OpenAI Codex
+
+</details>
+
+<details>
+<summary>Portfólio Jannike — ver prévia e detalhes</summary>
+
+<p align="center">
   <a href="https://portfolio-jannike.vercel.app/sobre">
-    <img src="assets/portfolio-jannike-preview.jpg" width="100%" alt="Prévia da página Sobre do Portfólio Jannike" />
+    <img src="assets/portfolio-jannike-preview.svg" width="100%" alt="Prévia da página Sobre do Portfólio Jannike" />
   </a>
 </p>
-Portfólio fotográfico para apresentação profissional de trabalhos, projetos e galerias. Projetos, fotografias, perfil e informações de contato podem ser administrados pelo Sanity CMS, sem alterar o código da aplicação.
 
-Tecnologias: React · TypeScript · Vite · React Router · Sanity CMS · Vitest · Testing Library
-Foco: apresentação visual, conteúdo gerenciável e experiência de navegação.
-Desenvolvimento com IA: GitHub Copilot · OpenAI Codex
-</details>Atividade
+Portfólio fotográfico para apresentação profissional de trabalhos, projetos e galerias. Projetos, fotografias, perfil e informações de contato podem ser administrados pelo **Sanity CMS**, sem alterar o código da aplicação.
+
+**Tecnologias:** React · TypeScript · Vite · React Router · Sanity CMS · Vitest · Testing Library<br>
+**Foco:** apresentação visual, conteúdo gerenciável e experiência de navegação.<br>
+**Desenvolvimento com IA:** GitHub Copilot · OpenAI Codex
+
+</details>
+
+<p align="center">
+  <strong>Estudos da faculdade</strong><br>
+  <a href="https://github.com/Contiaraujo/Desenvolvimento_Front-End">Desenvolvimento Front-End</a> ·
+  <a href="https://github.com/Contiaraujo/Algoritmo-e-Pensamento-Computacional">Algoritmo e Pensamento Computacional</a>
+</p>
+
+## Atividade
+
 <p align="center">
   <a href="https://github.com/Contiaraujo">
     <picture>
@@ -94,7 +131,9 @@ Desenvolvimento com IA: GitHub Copilot · OpenAI Codex
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Contiaraujo&amp;theme=github" width="92%" alt="Resumo horizontal da atividade de Gabriel no GitHub" />
     </picture>
   </a>
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/gabrielcontiaraujo/">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" />
   </a>&nbsp;&nbsp;
